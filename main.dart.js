@@ -92397,7 +92397,7 @@ A.eK.prototype={}
 A.jT.prototype={}
 A.L2.prototype={
 M(a){var s=null
-return new A.AT(B.Fr,"Crew Assignment",A.vY(s,s,"RobotoMono",B.eT,s),!1,s)}}
+return new A.AT(B.Fr,"Turnout Report shit",A.vY(s,s,"RobotoMono",B.eT,s),!1,s)}}
 A.z0.prototype={
 aj(){var s=A.c([],t.mW),r=A.c([],t.Oe)
 return new A.EU(s,r,new A.fd(B.bq,$.an()),A.c([new A.jT("A131"),new A.jT("A132"),new A.jT("A133")],t.uG),A.c(["DD","ND"],t.s))}}
@@ -92455,12 +92455,12 @@ for(j=0;j<4;++j){i=k[j]
 if(i!=null){s=b.r
 h=A.up(new A.au(s,new A.aog(i),A.T(s).i("au<1>")))
 if(h!=null){s=h.e+" "+A.aW8(h.b)+"\n"
-a0.a+=s}}else a0.a+="\n"}s=a0.a+="\n"}s=a0.a=s+"PA131 (-) - Gen - \n"
-for(g=0;g<4;++g){s+="\n"
+a0.a+=s}}else a0.a+="\n"}s=a0.a+="\n"}s=a0.a=s+"PA131 (QX2530X) - Gen 7 \n"
+for(g=0;g<4;++g){s+="SGT \n"
 a0.a=s}s+="\n"
 a0.a=s
-s=a0.a=s+"PA132 (-) - Gen - \n"
-for(g=0;g<4;++g){s+="\n"
+s=a0.a=s+"PA132 (QX2734A)- Gen 7 \n"
+for(g=0;g<4;++g){s+="SGT \n"
 a0.a=s}s+="\n"
 a0.a=s
 r=b.w
